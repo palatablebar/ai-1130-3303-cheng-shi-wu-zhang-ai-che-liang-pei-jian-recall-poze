@@ -1,0 +1,66 @@
+{
+  "plate": "ＲＭ-40 lift",
+  "requested_gap": 102,
+  "minimum_load": 300,
+  "base_model": "RM-40",
+  "radius": 3,
+  "spare_catalog": [
+    {
+      "sku": "AX-18",
+      "name": "RM-40 lift kit",
+      "model": "RM-40",
+      "gap": 102,
+      "load": 350,
+      "stock": 1,
+      "reserved": 0
+    },
+    {
+      "sku": "MX-22",
+      "name": "Eco aluminum ramp",
+      "model": "MX-22",
+      "gap": 103,
+      "load": 400,
+      "stock": 4,
+      "reserved": 1
+    },
+    {
+      "sku": "RM-00",
+      "name": "RM-40 lift 2022",
+      "model": "RM-00",
+      "gap": 102,
+      "load": 280,
+      "stock": 8,
+      "reserved": 0
+    },
+    {
+      "sku": "MX-23",
+      "name": "Eco heavy lift",
+      "model": "MX-23",
+      "gap": 110,
+      "load": 450,
+      "stock": 3,
+      "reserved": 0
+    }
+  ],
+  "edges": [
+    {
+      "from": "RM-40",
+      "to": "MX-22",
+      "certificate": "A22"
+    },
+    {
+      "from": "MX-22",
+      "to": "MX-23",
+      "certificate": "A23"
+    },
+    {
+      "from": "MX-23",
+      "to": "RM-40",
+      "certificate": "OLD"
+    }
+  ],
+  "blocked_certificates": [
+    "OLD"
+  ],
+  "limit": 3
+}
